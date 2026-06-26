@@ -1,0 +1,9 @@
+{
+  "name": "idea-to-capital",
+  "description": "A Claude Code plugin that turns AI project ideas into buyer-validated, verified, reusable capital assets.",
+  "version": "0.1.0",
+  "author": {
+    "name": "idea-to-capital contributors"
+  },
+  "license": "MIT"
+}

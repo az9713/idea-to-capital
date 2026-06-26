@@ -1,0 +1,23 @@
+# Idea-to-Capital operating rule
+
+Before implementing a new AI project, run:
+
+```text
+/idea-to-capital:triage <idea>
+```
+
+If the result is not `BUILD`, do not write code until the offer or validation path is reshaped.
+
+During implementation, maintain:
+
+```text
+docs/profit/current-opportunity.md
+docs/profit/buyer-validation.md
+docs/profit/offer.md
+docs/profit/build-spec.md
+docs/profit/verification-report.md
+docs/profit/decision-log.md
+docs/profit/next-actions.md
+```
+
+Never call a project complete until `/idea-to-capital:verify` returns `WORKING` or the remaining gaps are explicitly accepted.
